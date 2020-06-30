@@ -7,3 +7,6 @@ Para desplegar en heroku se uso el buildpack mars/create-react-app
 
 
 Mas info : https://github.com/mars/create-react-app-buildpack#usage
+
+Para trabajar en local se tiene que crear un archivo .env: 
+y establecer las url de la api y la fuente/carpeta de imagenes como variables de Entorno
