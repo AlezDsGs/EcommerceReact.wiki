@@ -16,3 +16,9 @@ Librerias interesantes que uso:
 
 * Ant Design https://ant.design/
 * Material Ui https://material-ui.com/
+
+Para trabajar con archivos locales por ejemplo un storage de imagenes se usa la extension:
+* Web Server for Chrome : https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb
+
+=============================================================
+* Averiguar como usar Azure Static Web Apps
